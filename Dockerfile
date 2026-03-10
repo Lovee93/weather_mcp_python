@@ -12,8 +12,8 @@ COPY pyproject.toml uv.lock ./
 # Install dependencies into the local .venv
 RUN uv sync --frozen --no-dev
 
-# Copy the rest of the application code
-COPY . .
+# Copy weather.py
+COPY weather.py .
 
 # Cloud Run sets the PORT environment variable natively
 ENV PORT=8080
